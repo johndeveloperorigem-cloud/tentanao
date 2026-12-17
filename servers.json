@@ -5,12 +5,12 @@
     "color": "878787",
     "x2": "false",
     "key": "1424",
-    "name": "SERVIDOR 1",
+    "name": "EM BREVE 1",
     "firstname": "76",
     "secondname": "",
     "url": "198.50.242.103",
-    "ip": "198.50.242.103",
-    "port": "7777"
+    "ip": "192.168.15.65",
+    "port": "7778"
   },
   {
     "online": "386",
@@ -18,11 +18,11 @@
     "color": "878787",
     "x2": "false",
     "key": "1424",
-    "name": "SERVIDOR TESTES | ACESSO DEV",
-    "firstname": "SERVIDOR TESTES | ACESSO DEV",
+    "name": "ORIGEM ROLEPLAY #1",
+    "firstname": "ORIGEM ROLEPLAY #Oficial",
     "secondname": "",
     "url": "198.50.242.103",
-    "ip": "198.50.242.103",
-    "port": "7778"
+    "ip": "192.168.15.65",
+    "port": "7777"
   }
 ]
